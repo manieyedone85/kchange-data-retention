@@ -1,0 +1,12 @@
+.git
+.gitignore
+target/
+*.log
+.idea/
+*.iml
+.vscode/
+README.md
+Dockerfile
+docker-compose.yml
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.jar 
